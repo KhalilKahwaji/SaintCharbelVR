@@ -250,7 +250,7 @@ MonoBehaviour:
   m_Name: Charbel_Pray
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.AnimationPlayableAsset
   m_Clip: {fileID: -203655887218126122, guid: 81449f9e25abf844aa11f23df2b111d7, type: 3}
-  m_Position: {x: 0, y: 0, z: 2.07}
+  m_Position: {x: 0, y: 0, z: 1.687}
   m_EulerAngles: {x: 0, y: 0, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
