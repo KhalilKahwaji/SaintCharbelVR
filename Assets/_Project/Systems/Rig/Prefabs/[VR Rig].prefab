@@ -535,7 +535,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: 8b26b298-7bf4-490e-b245-a039c0184303
-  instanceId: 19efb297-4382-4194-be5d-53b342e66092
+  instanceId: 9526b08a-5ed2-4943-a548-6c888d4c0ef7
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -991,6 +991,7 @@ GameObject:
   - component: {fileID: 2376441070254541932}
   - component: {fileID: 3428289758617414350}
   - component: {fileID: 5225749945228618941}
+  - component: {fileID: 1874389047210605003}
   m_Layer: 0
   m_Name: '[VR Rig]'
   m_TagString: Untagged
@@ -1029,7 +1030,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: e47682b9-c270-40b1-b16d-90b627a5ce1b
-  instanceId: d1e94237-53d2-4b8f-8889-f10a1ce2c3b6
+  instanceId: 8ea44d37-d11b-4e44-8b56-4797e9f854eb
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -1193,6 +1194,20 @@ MonoBehaviour:
   movementEnabled: 0
   locomotionObjects:
   - {fileID: 8010899195502426445}
+--- !u!114 &1874389047210605003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8285783833560455175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0525eb1ca8b860d489fdc35ba330453e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaintCharbel.HeadsetOffReset
+  secondsOff: 10
+  welcomeScene: 00_Welcome
 --- !u!1 &8835128752983236224
 GameObject:
   m_ObjectHideFlags: 0
@@ -1244,7 +1259,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: 8b26b298-7bf4-490e-b245-a039c0184303
-  instanceId: 22cc92a4-9a6e-422c-bcfa-9b81e845ece3
+  instanceId: 67260907-345a-4445-b1cd-56e88699eab4
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -1703,7 +1718,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: 81f55626-5fad-45e9-a1df-184f330da7ba
-  instanceId: a9990edf-7b2e-4283-86cd-5bfe81ed7ecb
+  instanceId: 3adf9397-d161-40fd-ad3b-ba9b32a00a45
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 2063f481-1b63-4eda-9ee8-a00df98536bc
