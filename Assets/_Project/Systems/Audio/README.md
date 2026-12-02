@@ -38,6 +38,10 @@ Drag one of these from `Prefabs/` into your scene and put a clip in its Audio So
 - **Any other Audio Source** (for example on a TouchTrigger with `CompletionFeedback`): set its **Output** to `MainMixer > SFX`.
 - To change how much the music drops, open `MainMixer` (Window → Audio → Audio Mixer), click Music or Ambience, and change the Duck Volume **Threshold** (lower = ducks sooner) or **Ratio** (higher = ducks more).
 
+## Narration voice
+
+Every group generates its placeholder narration with the same voice and settings: see [Narration-Voice-Settings.md](Narration-Voice-Settings.md).
+
 ## Known problems
 
 - Placeholder sounds (birds, footsteps) are simple generated sounds; replace them with real recordings when we have them, and update the credits.
