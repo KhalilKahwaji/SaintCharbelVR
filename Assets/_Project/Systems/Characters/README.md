@@ -14,7 +14,8 @@ Placeholder people for the scenes until the real 3D characters are delivered. Ch
 
 | File | What it is |
 |---|---|
-| `Prefabs/Charbel_Placeholder` | Charbel: dark robe colour, head lowered 15° (`HeadLowered`) |
+| `Prefabs/Charbel_Placeholder` | Charbel: the St Charbel model (black habit, hood, white beard), head lowered 15° (`HeadLowered`) |
+| `Charbel/StCharbel/StCharbel_Model.fbx` | The St Charbel model (made with Tripo, Mixamo skeleton). Humanoid, Scale Factor 1.6 (the file is 1.1 m tall), arms set to T-pose in the avatar so animations bend them correctly |
 | `Prefabs/Monk_Placeholder` | A monk: brown robe colour, head lowered 10° |
 | `Charbel/Charbel_Idle.fbx` | Breathing idle (loops) |
 | `Charbel/Charbel_Walk.fbx` | Short walk forward, 1.63 m (root motion) |
@@ -32,10 +33,11 @@ All animations are **Humanoid** and use the avatar from `Charbel_Idle.fbx`, so t
 5. So he doesn't snap back to where he started when the next clip begins: right-click the Pray clip and choose **Match Offsets to Previous Clip**.
 6. Select the track and set **Track Offsets** to **Apply Transform Offsets**, then set the start Position and Rotation (where he begins walking).
 
-Example: `Sandbox/Charbel/Charbel_WalkKneel.playable` (idle 0 to 2 s, walk 1.7 to 4 s, then kneel and pray). In that example the Pray clip's Position is set by hand to Z 2.07 (the walk's 1.76 m plus the 0.31 m the pray clip starts behind its root).
+Example: `Sandbox/Charbel/Charbel_WalkKneel.playable` (idle 0 to 2 s, walk 1.7 to 4 s, then kneel and pray). In that example the Pray clip's Position is set by hand to Z 1.69 (the walk's 1.42 m plus the 0.27 m the pray clip starts behind its root). These numbers depend on the character's size: if the model or its Scale Factor changes, use **Match Offsets to Previous Clip** again.
 
 ## Known problems
 
-- The current Mixamo body is a **female** model; swap it for a male character (download the character from Mixamo as FBX for Unity, T-pose, set Rig to Humanoid, and put it in the prefab instead).
+- `Monk_Placeholder` still uses the grey Mixamo body (a **female** model); swap it for a male monk character.
+- The St Charbel model is fairly low detail (about 10,800 vertices, made with an AI tool). Fine for a placeholder; the real model comes next semester.
 - The walk is a short "start walking" clip (1.9 s, 1.63 m). For longer walks, download a looping "Walking" from Mixamo with **In Place unticked**.
 - 🟠 If a character slides, floats or snaps back, ask the instructor.
